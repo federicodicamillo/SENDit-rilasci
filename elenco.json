@@ -1,12 +1,12 @@
 {
   "formato": 1,
-  "ultima": "1.3",
+  "ultima": "1.5",
   "minima_per_aggiornarsi": "0.9.2",
-  "pubblicata": "2026-11-09",
-  "note": "SENDit 1.3 - due piste nuove, e le sessioni divise per simulatore.\n\nDue piste nuove nei micro-settori: Hungaroring e Watkins Glen. Diventano undici i circuiti su cui la Comparazione puo' dividere il giro in micro-settori invece che nei tre settori del gioco.\n\nLe tue sessioni adesso stanno in una cartella per simulatore: quelle di Assetto Corsa Competizione in \"sessioni\\acc\". Al primo avvio SENDit ce le sposta da solo, senza copiare ne' cancellare niente, e i tuoi primati le seguono. Se una sessione non si puo' spostare resta dov'e', si vede comunque, e il diario dice perche'. E' il primo passo per avere piu' simulatori in SENDit.\n\nLe note delle versioni precedenti sono su GitHub.",
+  "pubblicata": "2026-11-27",
+  "note": "SENDit 1.5 - iRacing entra in SENDit.\n\nQuesta versione porta iRacing dentro SENDit, accanto ad Assetto Corsa Competizione. Se vieni dalla 1.3 trovi tutto questo per la prima volta.\n\nSENDit registra iRacing. Apri SENDit, apri iRacing e guida: SENDit riconosce da solo il gioco e registra la sessione in \"sessioni\\iracing\". Tempi giro per giro, settori della pista, giri invalidati, benzina. A fine sessione legge il file .ibt di iRacing e ne prende temperature e pressioni delle gomme giro per giro e la traiettoria; se il file non e' entrato, nella pagina della sessione lo puoi aggiungere dopo.\n\nLe sessioni di iRacing si aprono in tutte le pagine: Le mie sessioni, Sessione, Passo gara, Comparazione e la mappa. Nella home, sotto il profilo, scegli i tuoi simulatori: accendi ACC, iRacing o tutti e due, e vedi solo le sessioni dei simulatori accesi. Con tutti e due accesi ogni riga dice di quale si tratta.\n\nI setup di iRacing in \"Setups e livree\": le categorie e le auto di iRacing, i pacchetti (RME, VRS, HYMO...) e l'installazione nella cartella giusta dentro Documenti\\iRacing\\setups. Un setup si puo' mandare anche prendendolo dalla cartella del team. Le livree di iRacing si condividono da Trading Paints.\n\nLo stato dei server mostra solo i simulatori accesi, con la riga di iRacing (dati di status.iracing.com).\n\nGrip e bagnato di iRacing: le sessioni registrate da questa versione dicono la gommatura della pista e quanto era bagnata.\n\nNiente piu' sessioni vuote: un'uscita senza nemmeno un giro completato non compare piu', su ACC e su iRacing. I file non si cancellano.\n\nLe note delle versioni precedenti sono su GitHub.",
   "pacchetto": {
-    "url": "https://github.com/federicodicamillo/SENDit-rilasci/raw/main/pacchetti/SENDit-setup-1.3.exe",
-    "byte": 46826059,
-    "impronta_sha256": "8ba440ef7a380af4805eb41f041e4da84b1e426fdcaa5c0e7d0edf4ccb28db32"
+    "url": "https://github.com/federicodicamillo/SENDit-rilasci/releases/download/v1.5/SENDit-setup-1.5.exe",
+    "byte": 46952181,
+    "impronta_sha256": "eae040dc9dce718308a3eb8ec8f27da2b54f0a2b5ac70ecb301aee2e2be1a133"
   }
 }
