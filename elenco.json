@@ -1,12 +1,12 @@
 {
   "formato": 1,
-  "ultima": "1.6",
+  "ultima": "1.6.1",
   "minima_per_aggiornarsi": "0.9.2",
-  "pubblicata": "2026-12-07",
-  "note": "SENDit 1.6 - i micro-settori su iRacing.\n\nMicro-settori su iRacing. Spa 2024 combined, Misano GP, Fuji GP e Motegi (twinring fullrc) hanno i loro micro-settori anche su iRacing: in Comparazione vedi dove guadagni e dove perdi curva per curva, come su ACC. Le altre piste di iRacing dicono che non sono ancora disponibili. Su ACC non cambia niente.\n\nDa sapere: nelle gare a partenza lanciata iRacing fa partire il cronometro una trentina di metri dopo il traguardo, quindi nel giro 1 il primo micro-settore risulta circa otto decimi piu' lungo. E' il cronometro del gioco, non i confini.\n\nInstallare tanti setup in un colpo. Negli scambi fra piloti, nella pagina di un gruppo e in \"Per questa tappa\" puoi spuntare i setup che vuoi e installarli insieme, oppure installarli tutti; gli scambi si possono anche scartare in blocco.\n\nSetup di iRacing da una cartella qualunque. \"Da un'altra cartella\" adesso legge i setup di iRacing: una cartella fatta come quella del gioco, o il pacchetto di un creatore (VRS, HYMO...). Se la cartella non dice l'auto, la scegli tu; la pista SENDit la capisce dal nome dei file quando puo'.\n\nCorrezioni. Le gare di team con cambio pilota si registrano a nome di chi guida; SENDit chiede conferma prima di chiudersi; negli eventi di iRacing si sceglie anche la configurazione della pista; nella pagina Team le categorie sono divise per simulatore. E ci sono due auto nuove su iRacing.\n\nLe note delle versioni precedenti sono su GitHub.",
+  "pubblicata": "2026-12-09",
+  "note": "SENDit 1.6.1 - Daytona, e tre correzioni.\n\nMicro-settori a Daytona Road Course. E' la quinta pista di iRacing coi micro-settori, dopo Spa, Misano, Fuji e Motegi: in Comparazione vedi dove guadagni e dove perdi curva per curva. Sono sette.\n\nLa scelta dell'auto. Scegliendo la tua auto per un campionato, un gruppo o un evento adesso trovi le auto del simulatore giusto, e solo quelle della categoria per cui stai scegliendo: niente piu' elenco di tutte le auto di ACC quando il gruppo e' di iRacing.\n\nNiente piu' \"con ACC acceso\" quando ACC e' chiuso. Chiudendo SENDit dopo una serata di solo iRacing la domanda diceva che ACC era acceso: succede perche' la zona dei dati di ACC resta aperta anche a gioco chiuso se hai un altro programma di telemetria in funzione. Adesso la domanda e' quella semplice.\n\nUna nota sui crediti: la forma della mappa di Daytona viene dall'asse del tracciato di OpenStreetMap ((c) OpenStreetMap contributors, ODbL), perche' la sessione da cui l'abbiamo ricavata non aveva le coordinate. La spiegazione completa sta nel file LICENZA-OPENSTREETMAP.txt dentro SENDit. I micro-settori no: quelli vengono dai giri registrati, come su tutte le altre piste.\n\nLe note delle versioni precedenti sono su GitHub.",
   "pacchetto": {
-    "url": "https://github.com/federicodicamillo/SENDit-rilasci/releases/download/v1.6/SENDit-setup-1.6.exe",
-    "byte": 47008593,
-    "impronta_sha256": "1bacdae7a07413e81e63fc11e67096b82b2a2464f42279025661421c324e60c8"
+    "url": "https://github.com/federicodicamillo/SENDit-rilasci/releases/download/v1.6.1/SENDit-setup-1.6.1.exe",
+    "byte": 47018601,
+    "impronta_sha256": "46f11f2678534293d3cbc8b2ea4adbe9f6a01cdb716eb079c72bbb2e7871d3f5"
   }
 }
