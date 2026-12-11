@@ -1,12 +1,12 @@
 {
   "formato": 1,
-  "ultima": "1.6.1",
+  "ultima": "1.6.2",
   "minima_per_aggiornarsi": "0.9.2",
-  "pubblicata": "2026-12-09",
-  "note": "SENDit 1.6.1 - Daytona, e tre correzioni.\n\nMicro-settori a Daytona Road Course. E' la quinta pista di iRacing coi micro-settori, dopo Spa, Misano, Fuji e Motegi: in Comparazione vedi dove guadagni e dove perdi curva per curva. Sono sette.\n\nLa scelta dell'auto. Scegliendo la tua auto per un campionato, un gruppo o un evento adesso trovi le auto del simulatore giusto, e solo quelle della categoria per cui stai scegliendo: niente piu' elenco di tutte le auto di ACC quando il gruppo e' di iRacing.\n\nNiente piu' \"con ACC acceso\" quando ACC e' chiuso. Chiudendo SENDit dopo una serata di solo iRacing la domanda diceva che ACC era acceso: succede perche' la zona dei dati di ACC resta aperta anche a gioco chiuso se hai un altro programma di telemetria in funzione. Adesso la domanda e' quella semplice.\n\nUna nota sui crediti: la forma della mappa di Daytona viene dall'asse del tracciato di OpenStreetMap ((c) OpenStreetMap contributors, ODbL), perche' la sessione da cui l'abbiamo ricavata non aveva le coordinate. La spiegazione completa sta nel file LICENZA-OPENSTREETMAP.txt dentro SENDit. I micro-settori no: quelli vengono dai giri registrati, come su tutte le altre piste.\n\nLe note delle versioni precedenti sono su GitHub.",
+  "pubblicata": "2026-12-11",
+  "note": "SENDit 1.6.2 - i nomi di iRacing, e due correzioni.\n\nI nomi di iRacing sono di nuovo quelli giusti. Dall'aggiornamento del gioco dell'8 dicembre iRacing scrive i nomi fra virgolette, e nelle sessioni registrate da allora comparivano cosi': \"Daytona 2011 Road\", senza bandierina, senza micro-settori, e i setup e le sessioni di quell'auto non si trovavano. Adesso i nomi si leggono puliti, anche nelle sessioni che hai gia' registrato: non devi rifare niente, e nessun file viene riscritto.\n\nChiudendo SENDit non dice piu' \"con Assetto Corsa Competizione acceso\" quando ACC e' chiuso. Restava un caso: quando la zona dei dati di ACC si apre ma non si legge. Adesso un gioco conta come acceso solo se SENDit lo ha visto davvero.\n\nLa Lamborghini Temerario GT3 di iRacing ha il suo nome: sono 186 auto.\n\nLe note delle versioni precedenti sono su GitHub.",
   "pacchetto": {
-    "url": "https://github.com/federicodicamillo/SENDit-rilasci/releases/download/v1.6.1/SENDit-setup-1.6.1.exe",
-    "byte": 47018601,
-    "impronta_sha256": "46f11f2678534293d3cbc8b2ea4adbe9f6a01cdb716eb079c72bbb2e7871d3f5"
+    "url": "https://github.com/federicodicamillo/SENDit-rilasci/releases/download/v1.6.2/SENDit-setup-1.6.2.exe",
+    "byte": 47017288,
+    "impronta_sha256": "2a1080b57dd34de5d35b2c928dca06b4ffe87ccac004cfaf0d77e52ad29be39c"
   }
 }
